@@ -1,0 +1,30 @@
+{
+  "name": "@ru-ui/components",
+  "version": "2.0.0",
+  "main": "./es/index.js",
+  "module": "./es/index.mjs",
+  "types": "./es/src/index.d.ts",
+  "sideEffects": false,
+  "style": "./es/index.css",
+  "exports": {
+    ".": {
+      "types": "./es/src/index.d.ts",
+      "import": "./es/index.mjs",
+      "require": "./es/index.js"
+    },
+    "./es/index.css": "./es/index.css"
+  },
+  "files": [
+    "es",
+    "package.json"
+  ],
+  "scripts": {
+    "build": "vite build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@ru-ui/utils": "workspace:*"
+  }
+}

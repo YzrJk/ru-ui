@@ -1,0 +1,15 @@
+{
+  "name": "ru-ui",
+  "version": "1.0.0",
+  "description": "Vue3 Component Library",
+  "private": true,
+  "scripts": {},
+  "devDependencies": {
+    "@changesets/cli": "^2.29.8",
+    "@vitejs/plugin-vue": "^6.0.3",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.1",
+    "vite-plugin-dts": "^4.5.4",
+    "vue": "^3.5.26"
+  }
+}
