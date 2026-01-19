@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "Vue3 Component Library",
   "private": true,
+  "homepage": "https://ru-ui-docs-18bw-kweo01sgx-yzrjks-projects.vercel.app/",
   "scripts": {},
   "devDependencies": {
     "@changesets/cli": "^2.29.8",
